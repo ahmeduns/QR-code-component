@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png" />
+  <!-- Load Outfit from Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <title>Frontend Mentor | QR code component</title>
+
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+  <style>
+    /* Font loaded via the <link> above; use the font-family name exactly as provided */
+    *{
+      font-family: 'Outfit', sans-serif;
+    }
+    body{
+      margin: 0;
+      padding: 0%;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-direction: column;
+      background-color:  hsl(212, 45%, 89%);
+      /* no need for a font shorthand here; the * selector already sets the font */
+
+    }
+    .attribution {
+      font-size: 11px;
+      text-align: center;
+    }
+
+    .attribution a {
+      color: hsl(228, 45%, 44%);
+    }
+    .card {
+      margin: 10vb;
+      width: 300px;
+      border: 0.3px solid none ;
+      border-radius: 5%;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-direction: column;
+      background-color: white;
+      padding: 2%;
+
+
+    }
+    img {
+      width: 95%;
+      border-radius: 5%;
+    }
+    h1{
+      font-size: 26px;
+      text-align: center;
+      color:  hsl(218, 44%, 22%);
+    }
+    p{
+      color:  hsl(216, 15%, 48%);
+      padding: 2%;
+      text-align: center;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="card">
+    <img src="./images/image-qr-code.png" alt="a QR code image" />
+    <h1>Improve your front-end skills by building projects</h1>
+    <p>
+      Scan the QR code to visit Frontend Mentor and take your coding skills to
+      the next level
+    </p>
+  </div>
+
+  <div class="attribution">
+    Challenge by
+    <a href="https://www.frontendmentor.io?ref=challenge" target="_blank">Frontend Mentor</a>. Coded by <a href="#">Your
+      Name Here</a>.
+  </div>
+</body>
+
+</html>
